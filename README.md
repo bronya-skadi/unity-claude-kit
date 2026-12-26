@@ -62,3 +62,7 @@ Unity 在 2026 年 9 月发布了[官方 Claude Code 插件](https://github.com/
 - 哪些说法测过、依据是什么，见[测试与来源](测试与来源.md)。
 
 这不是 Unity 或 Anthropic 的官方产品。
+
+## 开源协议
+
+采用 [MIT 协议](LICENSE)：可以免费使用、修改和分发，包括商用，保留版权和协议声明即可。
